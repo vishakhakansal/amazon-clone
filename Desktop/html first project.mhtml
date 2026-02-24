@@ -1,0 +1,68 @@
+From: <Saved by Blink>
+Snapshot-Content-Location: http://127.0.0.1:5500/index.html
+Subject: Document
+Date: Mon, 22 Dec 2025 23:06:00 +0530
+MIME-Version: 1.0
+Content-Type: multipart/related;
+	type="text/html";
+	boundary="----MultipartBoundary--33kutsqgJBBUMu4fvF3Xc3YcQRB4rd6DgHV6PaHAKI----"
+
+
+------MultipartBoundary--33kutsqgJBBUMu4fvF3Xc3YcQRB4rd6DgHV6PaHAKI----
+Content-Type: text/html
+Content-ID: <frame-CDAD49DED94821EAF24EE7FA30B06E43@mhtml.blink>
+Content-Transfer-Encoding: quoted-printable
+Content-Location: http://127.0.0.1:5500/index.html
+
+<!DOCTYPE html><html lang=3D"en"><head><meta http-equiv=3D"Content-Type" co=
+ntent=3D"text/html; charset=3DUTF-8">
+   =20
+    <meta name=3D"viewport" content=3D"width=3Ddevice-width, initial-scale=
+=3D1.0">
+    <title>Document</title>
+  =20
+  =20
+
+    </head><body><h1>vishakha kansal</h1>
+   <h1>html learner</h1>
+   <hr>
+  =20
+
+
+
+   =20
+   <h2>about me</h2>
+   <hr>
+  <big><p>im a biggener frontend learner</p></big>
+  <big> <p>i learn to create simple designs</p></big>
+   <br>
+   <br>
+   <h2>skills</h2>
+   <hr>
+   <h2>HTML</h2>
+   <h2>CSS</h2>
+   <h2>GIT&amp;GITHUB</h2>
+   <br>
+   <br>
+   <h2>projects</h2>
+   <hr>
+   <h2>portfolio website</h2>
+   <p>simple personal website using html css</p>
+   <hr>
+  =20
+  <big> <h2>landing page</h2></big>
+   <big><p>basic landing page design</p></big>
+
+   <hr>
+   <br>
+   <h2>contact</h2>
+   <hr>
+  <big> <p>email;vishu@1234</p></big>
+
+   =20
+
+<!-- Code injected by live-server -->
+
+
+</body></html>
+------MultipartBoundary--33kutsqgJBBUMu4fvF3Xc3YcQRB4rd6DgHV6PaHAKI------
